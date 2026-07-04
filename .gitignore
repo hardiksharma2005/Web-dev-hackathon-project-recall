@@ -1,6 +1,18 @@
+# Secrets — never commit real credentials
 .env
+.streamlit/secrets.toml
+
+# Virtual environment and caches
 .venv/
 __pycache__/
 *.pyc
+*.pyo
+
+# Streamlit / Cognee runtime state
 .cognee_system/
 .data_storage/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
